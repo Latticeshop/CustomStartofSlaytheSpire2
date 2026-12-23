@@ -16,3 +16,9 @@ D:\RedAlert2Project\custom-start\.godot\mono\temp\obj\Debug\refint\CustomStart.d
 D:\RedAlert2Project\custom-start\.godot\mono\temp\obj\Debug\CustomStart.pdb
 D:\RedAlert2Project\custom-start\.godot\mono\temp\obj\Debug\CustomStart.genruntimeconfig.cache
 D:\RedAlert2Project\custom-start\.godot\mono\temp\obj\Debug\ref\CustomStart.dll
+D:\RedAlert2Project\custom-start\.godot\mono\temp\bin\Debug\CustomStart.deps.json
+D:\RedAlert2Project\custom-start\.godot\mono\temp\bin\Debug\CustomStart.runtimeconfig.json
+D:\RedAlert2Project\custom-start\.godot\mono\temp\bin\Debug\CustomStart.dll
+D:\RedAlert2Project\custom-start\.godot\mono\temp\bin\Debug\CustomStart.pdb
+D:\RedAlert2Project\custom-start\.godot\mono\temp\bin\Debug\GodotSharp.dll
+D:\RedAlert2Project\custom-start\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll

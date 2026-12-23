@@ -3,7 +3,7 @@
 	"name": "定制开局",
 	"author": "小格子铺",
 	"description": "纯配置模组：为每个角色自定义初始卡组与初始遗物，无任何前置依赖。",
-	"version": "1.0.0",
+	"version": "1.0.115",
 	"min_game_version": "0.109.0",
 	"has_pck": true,
 	"has_dll": true,
